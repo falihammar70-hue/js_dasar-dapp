@@ -1,0 +1,162 @@
+<!-- <body>
+<script>
+  class RekeningBank {
+    constructor(noRekening, saldo) {
+      this.noRekening = noRekening;
+      this.saldo = saldo;
+    }
+
+    setorTunai(nominal) {
+      this.saldo += nominal;
+      console.log(`Setor tunai Rp${nominal} berhasil. Saldo sekarang: Rp${this.saldo}`);
+    }
+
+    tarikTunai(nominal) {
+      if (nominal <= this.saldo) {
+        this.saldo -= nominal;
+        console.log(`Penarikan Rp${nominal} berhasil. Saldo sekarang: Rp${this.saldo}`);
+      } else {
+        console.log(`Penarikan Rp${nominal} gagal, saldo tidak cukup. Saldo: Rp${this.saldo}`);
+      }
+    }
+
+    cekSaldo() {
+      console.log(`No. Rekening: ${this.noRekening} | Saldo: Rp${this.saldo}`);
+    }
+  }
+
+  const rek1 = new RekeningBank("1011001", 1500000);
+  rek1.setorTunai(500000);
+  rek1.tarikTunai(300000);
+  rek1.cekSaldo();
+
+  const rek2 = new RekeningBank("1011002", 400000);
+  rek2.setorTunai(100000);
+  rek2.tarikTunai(600000);
+  rek2.cekSaldo();
+
+  const rek3 = new RekeningBank("1011003", 2500000);
+  rek3.setorTunai(750000);
+  rek3.tarikTunai(500000);
+  rek3.cekSaldo();
+</script>
+</body> -->
+
+<!-- <body>
+<script>
+  class Bank {
+    constructor(namaBank, daftarCabang) {
+      this.namaBank = namaBank;
+      this.daftarCabang = daftarCabang;
+    }
+
+    tambahCabang(cabangBaru) {
+      this.daftarCabang.push(cabangBaru);
+      console.log(`Kantor ${cabangBaru} berhasil ditambahkan.`);
+    }
+
+    hapusCabang(namaCabang) {
+      this.daftarCabang = this.daftarCabang.filter(cabang => cabang !== namaCabang);
+      console.log(`Kantor ${namaCabang} berhasil dihapus.`);
+    }
+
+    lihatCabang() {
+      console.log(`Bank: ${this.namaBank}`);
+      console.log(`Daftar Cabang: ${this.daftarCabang.join(", ")}`);
+    }
+  }
+
+  const bankNusantara = new Bank("Bank Nusantara", ["Cabang Cirebon", "Cabang Bandung"]);
+  bankNusantara.lihatCabang();
+  bankNusantara.tambahCabang("Cabang Semarang");
+  bankNusantara.hapusCabang("Cabang Bandung");
+  bankNusantara.lihatCabang();
+</script>
+</body> -->
+
+<!-- <body>
+<script>
+  class Akun {
+    constructor(username, email, password) {
+      this.username = username;
+      this.email = email;
+      this.password = password;
+    }
+
+    gantiPassword(passwordBaru) {
+      this.password = passwordBaru;
+      console.log(`Password untuk ${this.username} berhasil diperbarui.`);
+    }
+
+    infoAkun() {
+      console.log(`Username: ${this.username} | Email: ${this.email}`);
+    }
+  }
+
+  const user1 = new Akun("dappa_dev", "dappa@gmail.com", "rahasia123");
+  const user2 = new Akun("dimas_rpl", "dimas@gmail.com", "sandi456");
+  user1.gantiPassword("baru789");
+  user1.infoAkun();
+  user2.infoAkun();
+</script>
+</body> -->
+
+<!-- <body>
+<script>
+  class Toko {
+    constructor(namaToko, listProduk) {
+      this.namaToko = namaToko;
+      this.listProduk = listProduk;
+    }
+
+    tambahProduk(itemBaru) {
+      this.listProduk.push(itemBaru);
+      console.log(`Produk "${itemBaru}" berhasil ditambahkan.`);
+    }
+
+    hapusProduk(namaItem) {
+      this.listProduk = this.listProduk.filter(produk => produk !== namaItem);
+      console.log(`Produk "${namaItem}" berhasil dihapus.`);
+    }
+
+    tampilkanProduk() {
+      console.log(`Nama Toko: ${this.namaToko}`);
+      console.log(`Stok Produk: ${this.listProduk.join(", ")}`);
+    }
+  }
+
+  const tokoDappa = new Toko("Dappa Store", ["Jaket", "Celana Jeans", "Sneakers"]);
+  tokoDappa.tampilkanProduk();
+  tokoDappa.tambahProduk("Tas Ransel");
+  tokoDappa.tambahProduk("Kaos Polos");
+  tokoDappa.hapusProduk("Celana Jeans");
+  tokoDappa.tampilkanProduk();
+</script>
+</body> -->
+
+<!-- <body>
+<script>
+  class Karyawan {
+    constructor(nama, posisi, gaji) {
+      this.nama = nama;
+      this.posisi = posisi;
+      this.gaji = gaji;
+    }
+
+    naikGaji(persen) {
+      this.gaji += this.gaji * (persen / 100);
+      console.log(`Gaji ${this.nama} naik ${persen}%. Gaji terbaru: Rp${this.gaji}`);
+    }
+
+    profilKaryawan() {
+      console.log(`Nama: ${this.nama} | Posisi: ${this.posisi} | Gaji: Rp${this.gaji}`);
+    }
+  }
+
+  const pegawai1 = new Karyawan("Dappa", "Lead Developer", 6000000);
+  const pegawai2 = new Karyawan("Naufal", "UI Designer", 4000000);
+  pegawai1.naikGaji(15);
+  pegawai1.profilKaryawan();
+  pegawai2.profilKaryawan();
+</script>
+</body> -->

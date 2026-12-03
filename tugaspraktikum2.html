@@ -1,0 +1,166 @@
+<!-- <body>
+<script>
+  class Animal {
+    constructor(nama, suara) {
+      this.nama = nama;
+      this.suara = suara;
+    }
+
+    bersuara() {
+      console.log("Suara hewan");
+    }
+  }
+
+  class Dog extends Animal {
+    constructor(nama, suara, ras) {
+      super(nama, suara);
+      this.ras = ras;
+    }
+
+    bersuara() {
+      console.log(`${this.nama} (${this.ras}) bersuara: ${this.suara}`);
+    }
+  }
+
+  const anjing1 = new Dog("Bruno", "Guk guk", "Golden Retriever");
+  anjing1.bersuara();
+</script>
+</body> -->
+
+<!-- <body>
+<script>
+  class Book {
+    constructor(judul, penulis, tahunTerbit) {
+      this.judul = judul;
+      this.penulis = penulis;
+      this.tahunTerbit = tahunTerbit;
+    }
+
+    infoBuku() {
+      console.log(`Judul: ${this.judul}, Penulis: ${this.penulis}, Tahun: ${this.tahunTerbit}`);
+    }
+  }
+
+  class Ebook extends Book {
+    constructor(judul, penulis, tahunTerbit, harga) {
+      super(judul, penulis, tahunTerbit);
+      this.harga = harga;
+    }
+
+    infoBuku() {
+      console.log(`Judul Ebook: ${this.judul}, Penulis: ${this.penulis}, Tahun: ${this.tahunTerbit}, Harga: Rp${this.harga}`);
+    }
+  }
+
+  const ebook1 = new Ebook("Belajar JavaScript Modern", "Dappa", 2026, 85000);
+  ebook1.infoBuku();
+</script>
+</body> -->
+
+<!-- <body>
+<script>
+  class Employee {
+    constructor(nama, gajiBulanan) {
+      this.nama = nama;
+      this.gajiBulanan = gajiBulanan;
+    }
+
+    gajiTahunan() {
+      return this.gajiBulanan * 12;
+    }
+  }
+
+  class Manager extends Employee {
+    constructor(nama, gajiBulanan, divisi) {
+      super(nama, gajiBulanan);
+      this.divisi = divisi;
+    }
+
+    gajiTahunan() {
+      const gajiDasar = super.gajiTahunan();
+      const tunjanganBonus = 0.1 * gajiDasar;
+      return gajiDasar + tunjanganBonus;
+    }
+  }
+
+  const manajer1 = new Manager("Dappa", 4500000, "Pengembangan Aplikasi");
+  console.log(`Nama Pegawai: ${manajer1.nama}`);
+  console.log(`Gaji Bulanan: Rp${manajer1.gajiBulanan}`);
+  console.log(`Divisi: ${manajer1.divisi}`);
+  console.log(`Total Gaji Tahunan: Rp${manajer1.gajiTahunan()}`);
+</script>
+</body> -->
+
+<!-- <body>
+<script>
+  class Product {
+    constructor(kodeProduk, namaProduk, harga) {
+      this.kodeProduk = kodeProduk;
+      this.namaProduk = namaProduk;
+      this.harga = harga;
+    }
+
+    hitungTotal(jumlah) {
+      return this.harga * jumlah;
+    }
+  }
+
+  class ElectronicProduct extends Product {
+    constructor(kodeProduk, namaProduk, harga, biayaGaransi) {
+      super(kodeProduk, namaProduk, harga);
+      this.biayaGaransi = biayaGaransi;
+    }
+
+    hitungTotal(jumlah) {
+      const subtotal = super.hitungTotal(jumlah);
+      return subtotal + this.biayaGaransi;
+    }
+  }
+
+  const barang1 = new ElectronicProduct("EL-01", "Monitor Gaming", 3500000, 250000);
+  console.log(`Total harga ${barang1.namaProduk} termasuk garansi adalah Rp${barang1.hitungTotal(2)}`);
+</script>
+</body> -->
+
+<!-- <body>
+<script>
+  class BankAccount {
+    constructor(noRekening, pemilik, saldo) {
+      this.noRekening = noRekening;
+      this.pemilik = pemilik;
+      this.saldo = saldo;
+    }
+
+    setor(nominal) {
+      this.saldo += nominal;
+    }
+
+    tarik(nominal) {
+      if (nominal > this.saldo) {
+        console.log("Saldo tidak mencukupi");
+      } else {
+        this.saldo -= nominal;
+      }
+    }
+
+    transfer(nominal, tujuan) {
+      if (nominal > this.saldo) {
+        console.log("Saldo tidak mencukupi untuk transfer");
+      } else {
+        this.saldo -= nominal;
+        tujuan.setor(nominal);
+      }
+    }
+  }
+
+  const nasabah1 = new BankAccount("110022", "Dappa", 0);
+  const nasabah2 = new BankAccount("330044", "Fajar", 0);
+
+  nasabah1.setor(7500000);
+  console.log(`Saldo awal Dappa: Rp${nasabah1.saldo}`);
+
+  nasabah1.transfer(2500000, nasabah2);
+  console.log(`Saldo Dappa sekarang: Rp${nasabah1.saldo}`);
+  console.log(`Saldo Fajar sekarang: Rp${nasabah2.saldo}`);
+</script>
+</body> -->

@@ -1,0 +1,86 @@
+<script>
+// 1. Function Menghitung Rata-rata
+function hitungRataRata(dataAngka) {
+  let total = 0;
+
+  for (let i = 0; i < dataAngka.length; i++) {
+    total += dataAngka[i];
+  }
+
+  return total / dataAngka.length;
+}
+
+// 2. Function Mengurutkan Angka
+function urutkanData(dataAngka) {
+  return dataAngka.slice().sort(function(a, b) {
+    return a - b;
+  });
+}
+
+// 3. Function Mencari Angka Terbesar
+function cariTerbesar(dataAngka) {
+  let maks = dataAngka[0];
+
+  for (let i = 1; i < dataAngka.length; i++) {
+    if (dataAngka[i] > maks) {
+      maks = dataAngka[i];
+    }
+  }
+
+  return maks;
+}
+
+// 4. Function Deret Fibonacci
+function buatFibonacci(jumlahSuku) {
+  const deret = [];
+
+  for (let i = 0; i < jumlahSuku; i++) {
+    if (i === 0) {
+      deret.push(0);
+    } else if (i === 1) {
+      deret.push(1);
+    } else {
+      deret.push(deret[i - 1] + deret[i - 2]);
+    }
+  }
+
+  return deret;
+}
+
+// MENU UTAMA
+const pilihanMenu = prompt(
+  "=== MENU ARRAY ===\n" +
+  "1. Menghitung Nilai Rata-rata\n" +
+  "2. Mengurutkan Angka\n" +
+  "3. Mencari Angka Terbesar\n" +
+  "4. Deret Fibonacci\n\n" +
+  "Pilih menu (1-4):"
+);
+
+if (pilihanMenu === "1") {
+  const teksInput = prompt("Masukkan angka (pisahkan dengan koma):");
+  const daftarAngka = teksInput.split(",").map(Number);
+
+  alert("Nilai rata-rata = " + hitungRataRata(daftarAngka));
+
+} else if (pilihanMenu === "2") {
+  const teksInput = prompt("Masukkan angka (pisahkan dengan koma):");
+  const daftarAngka = teksInput.split(",").map(Number);
+
+  alert("Urutan angka = " + urutkanData(daftarAngka).join(", "));
+
+} else if (pilihanMenu === "3") {
+  const teksInput = prompt("Masukkan angka (pisahkan dengan koma):");
+  const daftarAngka = teksInput.split(",").map(Number);
+
+  alert("Angka terbesar = " + cariTerbesar(daftarAngka));
+
+} else if (pilihanMenu === "4") {
+  const n = parseInt(prompt("Masukkan jumlah deret Fibonacci:"));
+
+  alert("Deret Fibonacci = " + buatFibonacci(n).join(", "));
+
+} else {
+  alert("Pilihan tidak tersedia!");
+}
+</script>

@@ -1,0 +1,62 @@
+<script>
+// Function Luas Segitiga
+function hitungLuasSegitiga() {
+  const alas = parseFloat(prompt("Masukkan alas segitiga:"));
+  const tinggi = parseFloat(prompt("Masukkan tinggi segitiga:"));
+
+  const luas = 0.5 * alas * tinggi;
+
+  alert("Luas Segitiga = " + luas);
+}
+
+// Function Keliling Lingkaran
+function hitungKelilingLingkaran() {
+  const radius = parseFloat(prompt("Masukkan jari-jari lingkaran:"));
+
+  const keliling = 2 * 3.14 * radius;
+
+  alert("Keliling Lingkaran = " + keliling);
+}
+
+// Function Bilangan Prima
+function cekBilanganPrima() {
+  const bilangan = parseInt(prompt("Masukkan sebuah bilangan:"));
+  let statusPrima = true;
+
+  if (bilangan <= 1) {
+    statusPrima = false;
+  } else {
+    for (let i = 2; i < bilangan; i++) {
+      if (bilangan % i === 0) {
+        statusPrima = false;
+        break;
+      }
+    }
+  }
+
+  if (statusPrima) {
+    alert(bilangan + " adalah bilangan prima");
+  } else {
+    alert(bilangan + " bukan bilangan prima");
+  }
+}
+
+// Menu Utama
+const pilihanMenu = prompt(
+  "MENU APLIKASI\n" +
+  "1. Luas Segitiga\n" +
+  "2. Keliling Lingkaran\n" +
+  "3. Bilangan Prima\n" +
+  "Pilih menu (1-3):"
+);
+
+if (pilihanMenu === "1") {
+  hitungLuasSegitiga();
+} else if (pilihanMenu === "2") {
+  hitungKelilingLingkaran();
+} else if (pilihanMenu === "3") {
+  cekBilanganPrima();
+} else {
+  alert("Pilihan tidak tersedia!");
+}
+</script>

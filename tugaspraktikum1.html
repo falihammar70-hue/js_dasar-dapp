@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Praktikum OOP Dasar</title>
+</head>
+<body>
+<script>
+  // Latihan 1: Profil individu menggunakan class
+  class Person {
+    constructor(namaDepan, namaBelakang, umur) {
+      this.namaDepan = namaDepan;
+      this.namaBelakang = namaBelakang;
+      this.umur = umur;
+    }
+
+    tampilkanProfil() {
+      console.log(`Halo, nama saya ${this.namaDepan} ${this.namaBelakang}, usia saya ${this.umur} tahun.`);
+    }
+  }
+
+  const orang1 = new Person("Dappa", "Falih", 17);
+  const orang2 = new Person("Rizky", "Pratama", 16);
+  orang1.tampilkanProfil();
+  orang2.tampilkanProfil();
+
+  // Latihan 2: Luas dan keliling persegi panjang
+  class PersegiPanjang {
+    constructor(panjang, lebar) {
+      this.panjang = panjang;
+      this.lebar = lebar;
+    }
+
+    hitungLuas() {
+      return this.panjang * this.lebar;
+    }
+
+    hitungKeliling() {
+      return 2 * (this.panjang + this.lebar);
+    }
+  }
+
+  const bangun1 = new PersegiPanjang(10, 5);
+  console.log(`Luas persegi panjang: ${bangun1.hitungLuas()}`);
+  console.log(`Keliling persegi panjang: ${bangun1.hitungKeliling()}`);
+
+  // Latihan 3: Data mahasiswa
+  class Mahasiswa {
+    constructor(nama, nim, prodi) {
+      this.nama = nama;
+      this.nim = nim;
+      this.prodi = prodi;
+    }
+
+    infoMahasiswa() {
+      console.log(`Nama: ${this.nama} | NIM: ${this.nim} | Prodi: ${this.prodi}`);
+    }
+  }
+
+  const mhs1 = new Mahasiswa("Dappa", "20260101", "Rekayasa Perangkat Lunak");
+  const mhs2 = new Mahasiswa("Bagas", "20260102", "Teknik Komputer");
+  mhs1.infoMahasiswa();
+  mhs2.infoMahasiswa();
+
+  // Latihan 4: Perhitungan lingkaran
+  class Lingkaran {
+    constructor(radius) {
+      this.radius = radius;
+    }
+
+    hitungLuas() {
+      return Math.PI * this.radius * this.radius;
+    }
+
+    hitungKeliling() {
+      return 2 * Math.PI * this.radius;
+    }
+  }
+
+  const bulat = new Lingkaran(14);
+  console.log(`Luas lingkaran: ${bulat.hitungLuas().toFixed(2)}`);
+  console.log(`Keliling lingkaran: ${bulat.hitungKeliling().toFixed(2)}`);
+
+  // Latihan 5: Informasi kendaraan roda empat
+  class Mobil {
+    constructor(merk, warna, tahun) {
+      this.merk = merk;
+      this.warna = warna;
+      this.tahun = tahun;
+    }
+
+    deskripsiMobil() {
+      console.log(`Mobil ${this.merk} warna ${this.warna} keluaran tahun ${this.tahun}`);
+    }
+  }
+
+  const kendaraan1 = new Mobil("Civic", "Putih", 2022);
+  const kendaraan2 = new Mobil("Avanza", "Silver", 2023);
+  kendaraan1.deskripsiMobil();
+  kendaraan2.deskripsiMobil();
+</script>
+</body>
+</html>

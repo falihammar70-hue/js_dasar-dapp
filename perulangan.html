@@ -1,0 +1,321 @@
+<!-- dasar 1
+<script>
+  const batas = parseInt(prompt("Masukkan nilai n: "));
+  for (let i = 1; i <= batas; i++) {
+    console.log(i);
+  }
+</script> -->
+
+<!-- dasar 2
+<script>
+  const awal = parseInt(prompt("Masukkan batas awal:"));
+  const akhir = parseInt(prompt("Masukkan batas akhir:"));
+
+  for (let i = awal; i <= akhir; i++) {
+    console.log(i);
+  }
+</script> -->
+
+<!-- dasar 3
+<script>
+  const awal = parseInt(prompt("Masukkan batas awal:"));
+  const akhir = parseInt(prompt("Masukkan batas akhir:"));
+
+  for (let i = awal; i <= akhir; i++) {
+    if (i % 2 !== 0) {
+      console.log(i);
+    }
+  }
+</script> -->
+
+<!-- dasar 4
+<script>
+  const awal = parseInt(prompt("Masukkan batas awal:"));
+  const akhir = parseInt(prompt("Masukkan batas akhir:"));
+
+  for (let i = awal; i <= akhir; i++) {
+    if (i % 5 === 0) {
+      console.log(i);
+    }
+  }
+</script> -->
+
+<!-- menengah 1
+<script>
+  const awal = parseInt(prompt("Masukkan batas awal:"));
+  const akhir = parseInt(prompt("Masukkan batas akhir:"));
+  let hitungGanjil = 0;
+
+  for (let i = awal; i <= akhir; i++) {
+    if (i % 2 !== 0) {
+      hitungGanjil++;
+    }
+  }
+  console.log("Banyak bilangan ganjil:", hitungGanjil);
+</script> -->
+
+<!-- menengah 2
+<script>
+  const awal = parseInt(prompt("Masukkan batas awal:"));
+  const akhir = parseInt(prompt("Masukkan batas akhir:"));
+  let totalGanjil = 0;
+
+  for (let i = awal; i <= akhir; i++) {
+    if (i % 2 !== 0) {
+      totalGanjil += i;
+    }
+  }
+  console.log("Jumlah deret bilangan ganjil:", totalGanjil);
+</script> -->
+
+<!-- menengah 3
+<script>
+  const jumlahData = parseInt(prompt("Mau memasukkan berapa angka?"));
+  let total = 0;
+
+  for (let i = 1; i <= jumlahData; i++) {
+    const nilai = parseInt(prompt("Masukkan angka ke-" + i));
+    total += nilai;
+  }
+
+  const rataRata = total / jumlahData;
+  console.log("Jumlah semua angka:", total);
+  console.log("Rata-rata:", rataRata);
+</script> -->
+
+<!-- 4 MENENGAH
+<script>
+function jalankanMenu() {
+  let opsi = "";
+
+  while (opsi !== "3") {
+    opsi = prompt(
+      "MENU UTAMA:\n" +
+      "[1] Luas Segitiga\n" +
+      "[2] Luas Persegipanjang\n" +
+      "[3] Exit\n" +
+      "Masukkan pilihan No.:"
+    );
+
+    if (opsi === "1") {
+      const alas = parseFloat(prompt("Masukkan alas:"));
+      const tinggi = parseFloat(prompt("Masukkan tinggi:"));
+      const luas = 0.5 * alas * tinggi;
+      alert(`Luas Segitiga = ${luas}`);
+    } else if (opsi === "2") {
+      const panjang = parseFloat(prompt("Masukkan panjang:"));
+      const lebar = parseFloat(prompt("Masukkan lebar:"));
+      const luas = panjang * lebar;
+      alert(`Luas Persegipanjang = ${luas}`);
+    } else if (opsi === "3") {
+      alert("Program berhenti.");
+    } else {
+      alert("Pilihan tidak valid!");
+    }
+  }
+}
+
+jalankanMenu();
+</script> -->
+
+<!-- MAHIR 1
+<script>
+function cariFaktorial(n) {
+  if (n < 0) {
+    return "Nilai n harus >= 0";
+  }
+
+  let hasil = 1;
+  for (let i = 1; i <= n; i++) {
+    hasil *= i;
+  }
+
+  return hasil;
+}
+
+console.log(cariFaktorial(0));
+console.log(cariFaktorial(5));
+</script> -->
+
+<!-- mahir 2
+<script>
+function rincianFaktorial(n) {
+  if (n < 0) {
+    return "Nilai n harus >= 0";
+  }
+  if (n === 0) {
+    return "0!=1";
+  }
+
+  let hasil = 1;
+  let langkah = "";
+
+  for (let i = n; i >= 1; i--) {
+    hasil *= i;
+    langkah += i + (i > 1 ? "*" : "");
+  }
+
+  return `${n}!=${langkah}=${hasil}`;
+}
+
+console.log(rincianFaktorial(0));
+console.log(rincianFaktorial(5));
+</script> -->
+
+<!-- MAHIR 3
+<script>
+function cetakFibonacci(n) {
+  let x = 0, y = 1;
+  const deret = [];
+
+  for (let i = 0; i < n; i++) {
+    deret.push(x);
+    const berikut = x + y;
+    x = y;
+    y = berikut;
+  }
+
+  console.log(deret.join(", "));
+}
+
+cetakFibonacci(8);
+</script> -->
+
+<!-- MAHIR 4
+<script>
+function cariFPB(a, b) {
+  let m = Math.abs(a);
+  let n = Math.abs(b);
+
+  while (n !== 0) {
+    const sisa = m % n;
+    m = n;
+    n = sisa;
+  }
+
+  return m;
+}
+
+console.log(`FPB = ${cariFPB(24, 36)}`);
+</script> -->
+
+<!-- MAHIR 5
+<script>
+function votingKetuaKelas() {
+  const ADMIN_USER = "admin";
+  const ADMIN_PASS = "1234";
+
+  let suaraCalon1 = 0;
+  let suaraCalon2 = 0;
+
+  while (true) {
+    const pilih = prompt(
+      "Kandidat Ketua Kelas:\n" +
+      "[1] Dappa\n" +
+      "[2] Rizky\n" +
+      "[3] Cetak Rekap (khusus panitia)\n" +
+      "Masukkan Pilihan:"
+    );
+
+    if (pilih === null) break;
+
+    if (pilih === "1") {
+      suaraCalon1++;
+      alert("Terima kasih, suara untuk Dappa tercatat.");
+    } else if (pilih === "2") {
+      suaraCalon2++;
+      alert("Terima kasih, suara untuk Rizky tercatat.");
+    } else if (pilih === "3") {
+      const userInput = prompt("Masukkan Username Panitia:");
+      const passInput = prompt("Masukkan Password Panitia:");
+
+      if (userInput === ADMIN_USER && passInput === ADMIN_PASS) {
+        alert(
+          "=== REKAP PEROLEHAN SUARA ===\n" +
+          `[1] Dappa : ${suaraCalon1} suara\n` +
+          `[2] Rizky : ${suaraCalon2} suara`
+        );
+        break;
+      } else {
+        alert("Username atau password salah! Kembali ke menu utama.");
+      }
+    } else {
+      alert("Pilihan tidak tersedia.");
+    }
+  }
+}
+
+votingKetuaKelas();
+</script> -->
+
+<!-- MAHIR 6 n=4
+<script>
+function polaSatu(n) {
+  for (let i = 1; i <= n; i++) {
+    let baris = "";
+    for (let j = 1; j <= i; j++) {
+      baris += "*";
+    }
+    console.log(baris);
+  }
+}
+
+polaSatu(4);
+
+// 2
+function polaDua(n) {
+  for (let i = 1; i <= n; i++) {
+    let baris = "";
+    for (let j = 1; j < i; j++) {
+      baris += "0";
+    }
+    baris += "*";
+    console.log(baris);
+  }
+}
+
+polaDua(4);
+
+// 3
+function polaSilang(n) {
+  if (n % 2 === 0) {
+    console.log("Nilai n harus ganjil!");
+    return;
+  }
+
+  for (let i = 0; i < n; i++) {
+    let baris = "";
+    for (let j = 0; j < n; j++) {
+      if (i === j || i + j === n - 1) {
+        baris += "*";
+      } else {
+        baris += "0";
+      }
+    }
+    console.log(baris);
+  }
+}
+
+polaSilang(5);
+
+// 4
+function polaPiramida(n) {
+  if (n < 3) {
+    console.log("Nilai n harus >= 3!");
+    return;
+  }
+
+  for (let i = 1; i <= n; i++) {
+    let baris = "";
+    for (let j = 1; j <= (n * 2) - i; j++) {
+      baris += "0";
+    }
+    for (let k = 1; k <= (2 * i) - 1; k++) {
+      baris += "*";
+    }
+    console.log(baris);
+  }
+}
+
+polaPiramida(3);
+</script> -->
